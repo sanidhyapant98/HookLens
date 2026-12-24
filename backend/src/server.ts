@@ -7,6 +7,7 @@ import { connectDB } from './config/db';
 import { errorMiddleware } from './middleware/error.middleware';
 import healthRoutes from './routes/health.routes';
 import authRoutes from './routes/auth.routes';
+import endpointRoutes from './routes/endpoint.routes';
 
 const app: Application = express();
 
@@ -21,6 +22,7 @@ app.get('/', (_req, res) => {
 
 app.use('/api/health', healthRoutes);
 app.use('/api/auth', authRoutes);
+app.use('/api/endpoints', endpointRoutes);
 
 app.use((_req, _res, next) => {
   const err = new Error('Route not found') as Error & { statusCode?: number };

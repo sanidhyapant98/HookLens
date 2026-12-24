@@ -2,9 +2,9 @@
 
 ## Project Status
 
-**Current Phase:** Phase 2 — Webhook Endpoint Management
+**Current Phase:** Phase 3 — Event Management
 
-**Overall Progress:** 20%
+**Overall Progress:** 40%
 
 ---
 
@@ -62,31 +62,31 @@
 
 ## 2.1 Database
 
-- [ ] Design WebhookEndpoint model.
-- [ ] Define user relationship.
-- [ ] Add endpoint name.
-- [ ] Add endpoint URL.
-- [ ] Add secret key.
-- [ ] Add active/inactive status.
-- [ ] Add timestamps.
-- [ ] Add appropriate indexes.
+- [x] Design WebhookEndpoint model.
+- [x] Define user relationship.
+- [x] Add endpoint name.
+- [x] Add endpoint URL.
+- [x] Add secret key.
+- [x] Add active/inactive status.
+- [x] Add timestamps.
+- [x] Add appropriate indexes.
 
 ## 2.2 APIs
 
-- [ ] POST /api/endpoints
-- [ ] GET /api/endpoints
-- [ ] GET /api/endpoints/:id
-- [ ] PATCH /api/endpoints/:id
-- [ ] DELETE /api/endpoints/:id
+- [x] POST /api/endpoints
+- [x] GET /api/endpoints
+- [x] GET /api/endpoints/:id
+- [x] PATCH /api/endpoints/:id
+- [x] DELETE /api/endpoints/:id
 
 ## 2.3 Validation and Security
 
-- [ ] Validate endpoint URLs.
-- [ ] Ensure endpoints belong to authenticated users.
-- [ ] Prevent unauthorized endpoint modifications.
-- [ ] Implement SSRF protection.
-- [ ] Prevent access to private and internal IP ranges.
-- [ ] Protect endpoint secrets.
+- [x] Validate endpoint URLs.
+- [x] Ensure endpoints belong to authenticated users.
+- [x] Prevent unauthorized endpoint modifications.
+- [x] Implement SSRF protection.
+- [x] Prevent access to private and internal IP ranges.
+- [x] Protect endpoint secrets.
 
 **Milestone:** Developers can securely manage webhook endpoints.
 
